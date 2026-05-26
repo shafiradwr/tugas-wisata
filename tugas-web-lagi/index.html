@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Penggunaan DIV Tag</title>
+
+    <style type="text/css">
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #e6f0ff;
+        }
+
+        div.header {
+            border: 1px solid #000000;
+            margin: 5px;
+            background: #d915af;
+            height: 60px;
+            font-size: 2em;
+            text-align: center;
+            color: white;
+            line-height: 60px;
+            font-weight: bold;
+        }
+
+        div.sidebar {
+            border: 1px solid #fc4646;
+            margin: 5px;
+            background: #823939;
+            float: left;
+            width: 25%;
+            height: 350px;
+            font-size: 1.2em;
+            padding: 15px;
+        }
+
+        div.content {
+            border: 1px solid #330000;
+            margin: 5px;
+            background: #ffffff;
+            float: right;
+            width: 68%;
+            height: 350px;
+            padding: 15px;
+        }
+
+        div.footer {
+            border: 1px solid #000000;
+            margin: 5px;
+            background: #3399ff;
+            clear: both;
+            height: 50px;
+            font-size: 1em;
+            text-align: center;
+            color: white;
+            line-height: 50px;
+        }
+
+        ul{
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li{
+            background: #ef68bf;
+            margin: 10px 0;
+            padding: 10px;
+            text-align: center;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .gambar{
+            width: 300px;
+            height: 180px;
+            border: 1px solid #000000;
+            margin-top: 20px;
+            overflow: hidden;
+        }
+        .foto{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        HALAMAN WISATA
+    </div>
+
+    <div class="sidebar">
+
+        <h3>Menu</h3>
+
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+
+    </div>
+
+    <div class="content">
+
+        <h2>Taman Mini Indonesia Indah</h2>
+
+        <p>
+            Taman Mini Indonesia Indah (TMII) adalah tempat wisata budaya yang berada di Jakarta.
+            TMII menampilkan berbagai rumah adat, budaya, pakaian tradisional, dan kekayaan Indonesia
+            dari berbagai provinsi.
+        </p>
+
+        <div class="gambar">
+            <img src="Istana-anak-Indonesia-Taman-Mini-Indonesia-Indah.jpg" class="foto">
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Shafira Dwi Rahmadani 231011450239
+    </div>
+
+</body>
+
+</html>
